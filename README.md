@@ -1,10 +1,10 @@
 # Sales Analysis – Misuo Group Company (2024)
 Tools: Excel, Power Query, Pivot Tables
 
-Project Overview:
+# Project Overview:
 This project analyzes Misuo Group Company’s 2024 sales data to evaluate overall performance, product trends, and delivery efficiency. The dataset required extensive cleaning due to inconsistencies and shuffled records, which was handled using Power Query and Excel techniques.
 
-Key Objectives:
+# Key Objectives:
 Assess total sales and order trends
 
 Track cancelled orders and on-time delivery rates
@@ -13,7 +13,7 @@ Identify top-performing products and platforms
 
 Highlight monthly performance trends for strategic insights
 
-Key Insights:
+# Key Insights:
 Total sales: $1.28M
 
 Cancelled orders: 18% of total
@@ -34,7 +34,7 @@ Power Query for combining, transforming, and standardizing messy datasets
 
 KPI calculation and business insights extraction
 
-Repository Contents:
+# Repository Contents:
 
 Excel workbook with dashboard and analysis sheets
 
@@ -44,5 +44,5 @@ Instructions for exploring and interacting with the dashboard
 
 Report with Results, Insights, and Recommendations
 
-Impact:
+# Impact:
 Provides actionable insights for inventory planning, platform optimization, and improving on-time delivery, supporting data-driven decision-making for the company.
